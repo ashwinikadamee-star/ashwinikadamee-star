@@ -1,35 +1,8 @@
 ## Hi there 👋
 
  
-<div align="center">
-
-<img src="https://user-images.githubusercontent.com/7910856/87048834-84abea80-c1fc-11ea-9342-27b96a046ba4.gif" width="100%" alt="Welcome animation"/>
-
-# Hi 👋, I'm Ashwini Shinde
-
-### 🚀 Azure Data Engineer | Microsoft Fabric Data Engineer | PySpark & SQL Enthusiast
-
-**☁️ Azure Data Factory | Microsoft Fabric | Azure Databricks | PySpark | Python | SQL**
-
-</div>
 
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
-
-<p align="center">
-  <img src="https://github.com/matyo91/matyo91/raw/main/assets/github.gif" alt="Hi, I'm Ashh 👋 I'm a 🚀 AZURE DATA ENGINEER 🚀 I ❤️ coding ❤️">
-</p>
-
-<div align="center">
 
 [![Tailwind Components][logo-url]]  
 

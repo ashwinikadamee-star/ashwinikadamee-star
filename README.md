@@ -3,8 +3,14 @@
 <!--
 **ashwinikadamee-star/ashwinikadamee-star** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-[logo-url]: https://github.com/user-attachments/assets/3e5bde5f-7cad-4a36-a5d8-cc40e9d67e5e
+<div align="center">
 
+[![Tailwind Components][logo-url]][site-url]  
+
+</div>
+
+
+[logo-url]: https://github.com/user-attachments/assets/3e5bde5f-7cad-4a36-a5d8-cc40e9d67e5e
 
 Here are some ideas to get you started:
 

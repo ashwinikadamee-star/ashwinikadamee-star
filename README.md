@@ -14,6 +14,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 
+<p align="center">
+  <img src="https://github.com/matyo91/matyo91/raw/main/assets/github.gif" alt="Hi, I'm Ashh 👋 I'm a 🚀 AZURE DATA ENGINEER 🚀 I ❤️ coding ❤️">
+</p>
+
 <div align="center">
 
 [![Tailwind Components][logo-url]][site-url]  

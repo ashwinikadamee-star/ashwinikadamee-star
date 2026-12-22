@@ -143,7 +143,7 @@ I'm always interested in connecting with data engineering professionals and expl
 
 📧 **Email:** Add your professional email here.
 
-💼 **LinkedIn:** [Connect with me](https://linkedin.com/in/ashwini-shinde-6a3a88448)
+💼 **LinkedIn:** [Connect with me](https://linkedin.com/in/ashwini-shinde-6a3a88)
 
 🐙 **GitHub:** [ashwinikadamee-star](https://github.com/ashwinikadamee-star)
 

@@ -1,16 +1,7 @@
 ## Hi there 👋
 
-<!--
+
 **ashwinikadamee-star/ashwinikadamee-star** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-<div align="center">
-
-[![Tailwind Components][logo-url]][site-url]  
-
-</div>
-
-
-[logo-url]: https://github.com/user-attachments/assets/3e5bde5f-7cad-4a36-a5d8-cc40e9d67e5e
 
 Here are some ideas to get you started:
 
@@ -22,4 +13,13 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
+
+<div align="center">
+
+[![Tailwind Components][logo-url]][site-url]  
+
+</div>
+
+
+[logo-url]: https://github.com/user-attachments/assets/3e5bde5f-7cad-4a36-a5d8-cc40e9d67e5e
+[site-url]: https://daisyui.com/

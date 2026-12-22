@@ -20,7 +20,7 @@ Here are some ideas to get you started:
 
 <div align="center">
 
-[![Tailwind Components][logo-url]][site-url]  
+[![Tailwind Components][logo-url]]  
 
 </div>
 

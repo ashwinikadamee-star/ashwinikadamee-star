@@ -1,7 +1,18 @@
 ## Hi there 👋
 
+ 
+<div align="center">
 
-**ashwinikadamee-star/ashwinikadamee-star** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://user-images.githubusercontent.com/7910856/87048834-84abea80-c1fc-11ea-9342-27b96a046ba4.gif" width="100%" alt="Welcome animation"/>
+
+# Hi 👋, I'm Ashwini Shinde
+
+### 🚀 Azure Data Engineer | Microsoft Fabric Data Engineer | PySpark & SQL Enthusiast
+
+**☁️ Azure Data Factory | Microsoft Fabric | Azure Databricks | PySpark | Python | SQL**
+
+</div>
+
 
 Here are some ideas to get you started:
 
